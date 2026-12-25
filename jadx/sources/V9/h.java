@@ -1,0 +1,15 @@
+package V9;
+
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class h {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static int f18006a = 1;
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final int b() {
+        int i10 = f18006a;
+        f18006a = i10 + 1;
+        return i10;
+    }
+}

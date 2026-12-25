@@ -1,0 +1,15 @@
+package p167lb;
+
+import p012ab.a;
+
+/* JADX INFO: loaded from: classes2.dex */
+class M implements a {
+
+    /* JADX INFO: renamed from: q, reason: collision with root package name */
+    public static final M f38962q = new M();
+
+    @Override // p012ab.a
+    public Object invoke() {
+        return X.a.c0();
+    }
+}

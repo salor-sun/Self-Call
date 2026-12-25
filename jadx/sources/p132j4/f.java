@@ -1,0 +1,26 @@
+package p132j4;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes.dex */
+public class f extends ArrayList {
+    private f(int i10) {
+        super(i10);
+    }
+
+    public static f f(List list) {
+        return new f(list);
+    }
+
+    public static f j(Object... objArr) {
+        f fVar = new f(objArr.length);
+        Collections.addAll(fVar, objArr);
+        return fVar;
+    }
+
+    private f(List list) {
+        super(list);
+    }
+}

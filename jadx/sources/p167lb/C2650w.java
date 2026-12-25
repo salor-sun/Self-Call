@@ -1,0 +1,21 @@
+package p167lb;
+
+import p012ab.a;
+import p251rb.c0;
+
+/* JADX INFO: renamed from: lb.w, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes2.dex */
+class C2650w implements a {
+
+    /* JADX INFO: renamed from: q, reason: collision with root package name */
+    private final c0 f39135q;
+
+    public C2650w(c0 c0Var) {
+        this.f39135q = c0Var;
+    }
+
+    @Override // p012ab.a
+    public Object invoke() {
+        return A.G(this.f39135q);
+    }
+}

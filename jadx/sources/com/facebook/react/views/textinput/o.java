@@ -1,0 +1,49 @@
+package com.facebook.react.views.textinput;
+
+import com.facebook.react.bridge.Arguments;
+import com.facebook.react.bridge.WritableMap;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class o extends p218p6.d {
+
+    /* JADX INFO: renamed from: j, reason: collision with root package name */
+    public static final a f30915j = new a(null);
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    private final String f30916i;
+
+    public static final class a {
+        public /* synthetic */ a(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        private a() {
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public o(int i10, int i11, String str) {
+        super(i10, i11);
+        p026bb.n.g(str, "key");
+        this.f30916i = str;
+    }
+
+    @Override // p218p6.d
+    public String b() {
+        return "topKeyPress";
+    }
+
+    @Override // p218p6.d
+    public boolean c() {
+        return false;
+    }
+
+    @Override // p218p6.d
+    protected WritableMap l() {
+        WritableMap writableMapCreateMap = Arguments.createMap();
+        p026bb.n.f(writableMapCreateMap, "createMap(...)");
+        writableMapCreateMap.putString("key", this.f30916i);
+        return writableMapCreateMap;
+    }
+}

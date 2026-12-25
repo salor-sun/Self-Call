@@ -1,0 +1,35 @@
+.class public abstract Ltb/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field private static final a:LQb/c;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lob/o$a;->T:LQb/c;
+
+    .line 2
+    .line 3
+    sput-object v0, Ltb/d;->a:LQb/c;
+
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static final a()LQb/c;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ltb/d;->a:LQb/c;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

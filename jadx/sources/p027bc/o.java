@@ -1,0 +1,19 @@
+package p027bc;
+
+import p012ab.a;
+
+/* JADX INFO: loaded from: classes2.dex */
+class o implements a {
+
+    /* JADX INFO: renamed from: q, reason: collision with root package name */
+    private final q f27408q;
+
+    public o(q qVar) {
+        this.f27408q = qVar;
+    }
+
+    @Override // p012ab.a
+    public Object invoke() {
+        return q.j(this.f27408q);
+    }
+}

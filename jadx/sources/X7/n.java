@@ -1,0 +1,41 @@
+package X7;
+
+import android.os.Bundle;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class n {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static final Set f18619a = new HashSet(Arrays.asList("native", "unity"));
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    private static final Map f18620b = new HashMap();
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    private static final Y7.i f18621c = new Y7.i("PlayCoreVersion");
+
+    public static Bundle a() {
+        Bundle bundle = new Bundle();
+        Map mapB = b();
+        bundle.putInt("playcore_version_code", ((Integer) mapB.get("java")).intValue());
+        if (mapB.containsKey("native")) {
+            bundle.putInt("playcore_native_version", ((Integer) mapB.get("native")).intValue());
+        }
+        if (mapB.containsKey("unity")) {
+            bundle.putInt("playcore_unity_version", ((Integer) mapB.get("unity")).intValue());
+        }
+        return bundle;
+    }
+
+    public static synchronized Map b() {
+        Map map;
+        map = f18620b;
+        map.put("java", 11004);
+        return map;
+    }
+}

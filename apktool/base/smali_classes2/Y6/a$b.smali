@@ -1,0 +1,162 @@
+.class final LY6/a$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lg8/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LY6/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1a
+    name = "b"
+.end annotation
+
+
+# static fields
+.field static final a:LY6/a$b;
+
+.field private static final b:Lg8/c;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, LY6/a$b;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, LY6/a$b;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, LY6/a$b;->a:LY6/a$b;
+
+    .line 7
+    .line 8
+    const-string v0, "storageMetrics"
+
+    .line 9
+    .line 10
+    invoke-static {v0}, Lg8/c;->a(Ljava/lang/String;)Lg8/c$b;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    invoke-static {}, Lj8/a;->b()Lj8/a;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v1
+
+    .line 18
+    const/4 v2, 0x1
+
+    .line 19
+    invoke-virtual {v1, v2}, Lj8/a;->c(I)Lj8/a;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v1
+
+    .line 23
+    invoke-virtual {v1}, Lj8/a;->a()Lj8/d;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v1
+
+    .line 27
+    invoke-virtual {v0, v1}, Lg8/c$b;->b(Ljava/lang/annotation/Annotation;)Lg8/c$b;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    invoke-virtual {v0}, Lg8/c$b;->a()Lg8/c;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, LY6/a$b;->b:Lg8/c;
+
+    .line 36
+    .line 37
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lb7/b;
+
+    .line 2
+    .line 3
+    check-cast p2, Lg8/e;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0, p1, p2}, LY6/a$b;->b(Lb7/b;Lg8/e;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public b(Lb7/b;Lg8/e;)V
+    .locals 1
+
+    .line 1
+    sget-object v0, LY6/a$b;->b:Lg8/c;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lb7/b;->a()Lb7/e;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-interface {p2, v0, p1}, Lg8/e;->c(Lg8/c;Ljava/lang/Object;)Lg8/e;
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method

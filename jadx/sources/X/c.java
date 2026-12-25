@@ -1,0 +1,8 @@
+package X;
+
+import androidx.compose.ui.e;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface c extends e.b {
+    void o(p029c0.c cVar);
+}

@@ -1,0 +1,7 @@
+package p012ab;
+
+import Ma.InterfaceC1153e;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface k extends InterfaceC1153e {
+}

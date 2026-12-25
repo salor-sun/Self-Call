@@ -1,0 +1,6 @@
+.class public interface abstract Lhb/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lhb/c;
